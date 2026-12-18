@@ -1,0 +1,68 @@
+﻿ZED IA - TERMOS DE USO E POLÍTICA DE PRIVACIDADE
+Versão 1.0 - dezembro de 2026
+Desenvolvedor: Rilker Andrade ("nós")
+Contato: WhatsApp (11) 95448-5346
+
+Ao instalar ou usar o ZED IA ("programa"), você concorda com estes termos. Se não concordar, não instale.
+
+
+1. O QUE É O ZED IA
+
+O ZED IA é um assistente de voz para Windows. Ele ouve comandos de voz, responde falando, pode abrir programas, criar lembretes e alarmes, ler a tela quando você pede e, no modo "Pilot", controlar o mouse e o teclado para fazer tarefas que você mandar.
+
+
+2. TESTE GRÁTIS E LICENÇA
+
+2.1. O programa pode ser usado de graça por 7 (sete) dias a partir da primeira vez que é aberto neste computador. Depois disso, é preciso ativar uma licença paga (mensal ou vitalícia).
+2.2. A licença é pessoal e vale para UM computador (ligada ao "código do PC" mostrado em Configurações > Licença). Não é permitido revender, compartilhar, copiar, descompilar, modificar ou tentar burlar o controle de licença ou do teste grátis.
+2.3. Para controlar o teste grátis e a licença, o programa e o instalador gravam registros técnicos em pastas do sistema e no Registro do Windows deste computador. Esses registros não são apagados ao desinstalar, para que o teste grátis não recomece. Eles não contêm dados pessoais: só datas, o serial e o código do PC. Apagar ou alterar esses registros para burlar o teste grátis é proibido (item 2.2).
+2.4. Direito de arrependimento: compras feitas pela internet podem ser canceladas em até 7 (sete) dias após o pagamento, com devolução do valor, conforme o art. 49 do Código de Defesa do Consumidor. Basta pedir pelo contato acima.
+
+
+3. PRIVACIDADE: O QUE FICA NO SEU COMPUTADOR
+
+3.1. Microfone: o ZED escuta o microfone para perceber a palavra de ativação ("Zed") e os seus comandos. O reconhecimento da fala (voz para texto) é feito NO SEU COMPUTADOR. O áudio do microfone não é enviado para nós.
+3.2. Identificação por voz (opcional): se você ligar a "identificação por voz", o ZED guarda neste computador uma assinatura numérica da sua voz, para responder só a você. Ela é um dado biométrico: só é criada com a sua ação, fica apenas neste computador e pode ser apagada a qualquer momento em Configurações.
+3.3. Câmera (opcional): o "modo visão" usa a câmera só enquanto está ligado e só depois de você permitir. As imagens são analisadas no seu computador.
+3.4. Tela: quando você pede para o ZED ler ou usar a tela (por exemplo, no modo Pilot), ele captura a imagem da tela para entender o que fazer.
+3.5. Lembretes, anotações, atalhos, histórico e configurações ficam guardados neste computador, na sua pasta de usuário.
+3.6. Nós não recebemos, não vendemos e não compartilhamos os seus dados. O programa não envia estatísticas de uso.
+
+
+4. QUANDO O PROGRAMA USA A INTERNET
+
+4.1. Primeira abertura: o ZED baixa uma vez a sua inteligência artificial local (cerca de 2,5 GB) do serviço Ollama (ollama.com). Depois disso, ela funciona sem internet.
+4.2. Voz do ZED: a voz "online" (mais natural) é gerada por um serviço de voz da Microsoft. Para isso, o TEXTO que o ZED vai falar é enviado a esse serviço. Sem internet, ou com a opção de voz privada ligada, o ZED usa a voz do próprio Windows, sem enviar nada.
+4.3. IA na nuvem (opcional): se você cadastrar a sua própria chave de API de um provedor de IA (por exemplo OpenAI, Google, Anthropic, Groq ou outro), o texto dos seus pedidos e, quando necessário, imagens da tela ou da câmera, serão enviados a esse provedor para gerar a resposta. Nesse caso valem também os termos e a política de privacidade do provedor escolhido. Os custos dessa chave são seus.
+4.4. Atualizações: ao abrir, o programa consulta o GitHub para saber se há uma versão nova. Nenhum dado seu é enviado.
+4.5. Pesquisas e páginas que você pedir para abrir usam a internet normalmente.
+
+
+5. USO RESPONSÁVEL
+
+5.1. O ZED pode desligar ou reiniciar o computador, abrir e fechar programas e, no modo Pilot, clicar e digitar sozinho. Ele pede confirmação nas ações mais sensíveis, mas você é responsável pelos comandos que dá e por acompanhar o que ele faz.
+5.2. A inteligência artificial pode errar ou dar informações incorretas. Não use o ZED como única fonte para decisões médicas, jurídicas, financeiras ou de segurança.
+5.3. Não use o programa para atividades ilegais ou para gravar outras pessoas sem consentimento.
+
+
+6. GARANTIA E RESPONSABILIDADE
+
+6.1. O programa é fornecido "no estado em que se encontra". Fazemos o possível para que funcione bem e corrigimos os problemas informados, mas não garantimos que funcione sem falhas em todo computador. Por isso existe o teste grátis: teste antes de comprar.
+6.2. Na máxima extensão permitida pela lei, nossa responsabilidade fica limitada ao valor pago pela licença. Isso não afasta os direitos garantidos pelo Código de Defesa do Consumidor.
+
+
+7. SEUS DIREITOS (LGPD)
+
+Como os dados ficam no seu computador, você tem controle total sobre eles: pode apagar o histórico, a identificação por voz, os lembretes e as configurações pelo programa, ou desinstalar o ZED. Para dúvidas sobre privacidade, fale conosco pelo contato acima.
+
+
+8. SOFTWARE DE TERCEIROS
+
+O ZED IA usa componentes de código aberto, cada um com a sua licença (Apache 2.0, MIT, Creative Commons e outras). Os créditos e as licenças estão nos arquivos LICENSE e NOTICE, na pasta de instalação. Essas licenças valem para os componentes de terceiros; o ZED IA, sua marca, suas traduções, seus recursos novos e o controle de licença são de Rilker Andrade.
+
+
+9. MUDANÇAS NESTES TERMOS
+
+Podemos atualizar estes termos em versões novas do programa. A versão em vigor é sempre a que acompanha o programa instalado.
+
+Lei aplicável: leis da República Federativa do Brasil.
