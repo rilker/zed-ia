@@ -98,6 +98,5 @@ Para comprar, abra o ZED → **Configurações** → **Licença** → **Comprar 
 ---
 
 <p align="center">
-  Criado por <a href="https://github.com/rilker"><b>Rilker Andrade</b></a> · © 2026<br/>
-  <sub>O ZED IA usa componentes de código aberto; os créditos estão no arquivo NOTICE da instalação.</sub>
+  Criado por <a href="https://github.com/rilker"><b>Rilker Andrade</b></a> · © 2026
 </p>
