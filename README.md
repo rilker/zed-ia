@@ -76,7 +76,7 @@
 **Privacidade:** o que você fala é transformado em texto **no seu próprio computador**. Lembretes, anotações e histórico ficam só no seu PC. Detalhes em [Termos de Uso e Privacidade](Termos-de-Uso-e-Privacidade.txt).
 
 <p align="center">
-  <img src="assets/tela-avatares.png" width="820" alt="Avatares do ZED IA" />
+  <img src="assets/tela-capuz.png" width="820" alt="ZED IA com o avatar Capuz vermelho 3D" />
 </p>
 
 ---
