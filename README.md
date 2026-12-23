@@ -43,7 +43,7 @@
 
 🔄 **Atualização:** quando sair uma versão nova, o ZED avisa ao abrir. Basta instalar por cima: a licença e as configurações continuam.
 
-<sub>Para conferir o arquivo (SHA-256): `3138dd317aea749ccfce3f50a869f28741942aaf35da7fe69fc1a9652aadf806`</sub>
+<sub>Para conferir o arquivo (SHA-256): `4bfb40beee18e0fa8cf96fc1ffbc892cbc0da785fb730735c9cac2b3dce79934`</sub>
 
 ### 💻 Requisitos
 | | Mínimo | Recomendado |
